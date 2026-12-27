@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8e9e8">
+<title>For Sayang ❤️</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; padding: 24px;
+    display: flex; align-items: center; justify-content: center;
+    background: #f8e9e8; color: #704f54;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  .page {
+    width: min(100%, 520px); padding: 38px 28px;
+    background: #fffaf2; border: 1px solid #efd5d2;
+    border-radius: 18px; text-align: center;
+    box-shadow: 0 12px 35px rgba(130, 83, 91, .10);
+  }
+  h1 { margin: 0 0 18px; color: #b87985; font-size: 30px; font-weight: normal; }
+  .heart { font-size: 34px; margin-bottom: 12px; }
+  .hint { color: #a77f83; font: 14px Arial, sans-serif; margin: 0 0 18px; }
+  input {
+    width: 100%; padding: 14px 16px; margin-bottom: 12px;
+    border: 1px solid #e8c9c8; border-radius: 9px;
+    background: #fff; color: #704f54; font-size: 16px;
+    text-align: center; outline: none;
+  }
+  input:focus { border-color: #c58c96; }
+  button {
+    width: 100%; padding: 13px; border: 0; border-radius: 9px;
+    background: #d7a3a8; color: white; font-size: 16px;
+    cursor: pointer;
+  }
+  button:hover { background: #c58c96; }
+  #error { min-height: 20px; margin-top: 12px; color: #b66d78; font: 13px Arial, sans-serif; }
+  #letter { display: none; text-align: left; }
+  #letter h1 { text-align: center; margin-bottom: 22px; }
+  .message { white-space: pre-line; font-size: 17px; line-height: 1.9; }
+  .ending { text-align: center; margin-top: 24px; color: #b87985; font-size: 20px; }
+  .little { margin-top: 22px; text-align: center; color: #c49a9b; font-size: 13px; }
+</style>
+</head>
+<body>
+<main class="page">
+  <section id="passwordPage">
+    <div class="heart">💌</div>
+    <h1>Enter Password ❤️</h1>
+    <p class="hint">(Hint: someone special name)</p>
+    <input id="password" type="password" placeholder="Enter password" autocomplete="off">
+    <button onclick="openLetter()">Open</button>
+    <div id="error" role="status"></div>
+  </section>
+
+  <section id="letter">
+    <h1>Dear Sayang ❤️</h1>
+    <div class="message">saya tau yang saya dah buat silap dekat awak sayanggg and saya minta maaf sangat sangatt😔.. saya takde niat pun nak sakitkan hati awak sayanggg… saya tanak tengok awak sedih…  banyak sangattt salah saya dekat awak sayanggg… saya menyesal sayang buat awak macam ni😔…  saya tanak kita jadi asing sebab perangai saya ni sayanggg🙁… you are the only one for me sayang🫶🏻… saya sayangggg sangat dekat awak sayanggg ❤️  Thank you sebab sabar dengan saya sayanggg…🤍 saya appreciate sangattt sayang🤍  saya harap awak maafkan sayaa sayangggg🫠  I love you sayanggg ❤️🫶🏻</div>
+    <div class="ending">I love you 🤍</div>
+    <div class="little">a little letter, made with love ♡</div>
+  </section>
+</main>
+<script>
+function openLetter() {
+  const value = document.getElementById('password').value;
+  if (value === 'syaira') {
+    document.getElementById('passwordPage').style.display = 'none';
+    document.getElementById('letter').style.display = 'block';
+  } else {
+    document.getElementById('error').textContent = 'Wrong password. Try again ❤️';
+  }
+}
+document.getElementById('password').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter') openLetter();
+});
+</script>
+</body>
+</html>
